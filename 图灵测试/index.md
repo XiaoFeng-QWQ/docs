@@ -21,3 +21,4 @@
 - [WebSocket API](/图灵测试/api接口/02.WebSocket接口文档)
 - [TuringTalk 接口完整文档](/图灵测试/api接口/03.TuringTalk接口完整文档)
 - [聊天室结构化消息解析](/图灵测试/api接口/04.聊天室结构化消息解析)
+- [积木与 OAuth 2.0 接口文档](/图灵测试/api接口/05.积木与OAuth接口文档)
