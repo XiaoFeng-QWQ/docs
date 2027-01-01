@@ -422,6 +422,8 @@ BOT 已在鉴权成功时自动加入聊天室；BOT 发送 `lobby_join` 会被�
 
 **触发条件**：已加入聊天室 + 未被禁言 + 未被孤立 + 通过频率限制。
 
+**消息内图片**：`content` 支持 Markdown 图片语法 `![说明](https://example.com/pic.png)`，会在聊天室渲染为图片。图片链接必须为 `http(s)://` 且以图片扩展名结尾（png / jpg / jpeg / gif / webp / bmp / svg / ico），否则不渲染为图片；图片由用户客户端直接向该地址请求加载。
+
 **广播（普通文本）**：
 ```json
 {
